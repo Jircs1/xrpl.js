@@ -14,12 +14,12 @@
     "update:confirm": "npx npm-check-updates --configFileName .ncurc.json -u"
   },
   "dependencies": {
-    "@xrplf/isomorphic": "file:packages/isomorphic",
+    "@xrplf/isomorphic": "1.0.1",
     "@xrplf/secret-numbers": "file:packages/secret-numbers",
     "ripple-address-codec": "file:packages/ripple-address-codec",
-    "ripple-binary-codec": "file:packages/ripple-binary-codec",
+    "ripple-binary-codec": "2.1.0",
     "ripple-keypairs": "file:packages/ripple-keypairs",
-    "xrpl": "file:packages/xrpl"
+    "xrpl": "3.1.0"
   },
   "devDependencies": {
     "@types/chai": "^4.2.21",
